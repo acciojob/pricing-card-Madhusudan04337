@@ -1,1 +1,48 @@
 /*  your css code here. If applicable */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  font-family: "Times New Roman", Times, serif;
+}
+
+.card {
+  width: 340px;
+  padding: 28px 24px 32px;
+  background-color: #f4f4f4;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.14);
+  text-align: center;
+}
+
+.card img {
+  width: 240px;
+  height: 150px;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto 20px;
+}
+
+.card h1 {
+  font-size: 32px;
+  margin: 0 0 10px;
+}
+
+.card p {
+  font-size: 20px;
+  line-height: 1.35;
+  margin: 0 auto 12px;
+}
+
+.card button {
+  padding: 12px 22px;
+  background-color: #ff6958;
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 20px;
+  cursor: pointer;
+  margin-top: 12px;
+}
